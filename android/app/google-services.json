@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "359725927948",
+    "project_id": "gather-sphere",
+    "storage_bucket": "gather-sphere.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:359725927948:android:22927f09963f974730a829",
+        "android_client_info": {
+          "package_name": "com.example.gather_sphere"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5usNQ6DMQjUrtBDb-RiclsFr7DZAVn30"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

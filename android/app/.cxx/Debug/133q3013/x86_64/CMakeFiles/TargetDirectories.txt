@@ -1,0 +1,2 @@
+D:/0Saudi Projects/0 Apps/0P Gathe Sphere/gather_sphere/android/app/.cxx/Debug/133q3013/x86_64/CMakeFiles/edit_cache.dir
+D:/0Saudi Projects/0 Apps/0P Gathe Sphere/gather_sphere/android/app/.cxx/Debug/133q3013/x86_64/CMakeFiles/rebuild_cache.dir
